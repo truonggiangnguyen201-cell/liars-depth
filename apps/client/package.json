@@ -1,0 +1,1 @@
+{"name":"@depth/client","version":"0.1.0","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build"},"dependencies":{"@colyseus/sdk":"^0.18.10","@depth/core":"^0.1.0","@fontsource/alfa-slab-one":"^5.3.0","@fontsource/be-vietnam-pro":"^5.3.0","framer-motion":"^14.14.0","react":"^19.3.1","react-dom":"^19.3.1","zustand":"^5.1.0"}}

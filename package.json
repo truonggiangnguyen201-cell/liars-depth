@@ -1,0 +1,29 @@
+{
+  "name": "liars-depth",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=26" },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "simulate": "node tools/simulate.ts",
+    "dev": "npm run dev -w @depth/client",
+    "build": "npm run build -w @depth/client",
+    "server": "node apps/server/src/index.ts",
+    "start": "node apps/server/src/index.ts"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

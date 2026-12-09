@@ -1,0 +1,1 @@
+{"name":"@depth/server","version":"0.1.0","private":true,"type":"module","dependencies":{"@depth/core":"^0.1.0","colyseus":"^0.18.12","express":"^5.3.0"}}
